@@ -21,37 +21,6 @@ export function SocialMedia() {
         </li>
 
         <li>
-          <a href="https://api.whatsapp.com/send?phone=5511977761749&text=Me%20interessei%20pelo%20seu%20trabalho%2C%20vamos%20conversar%20%3F"
-            rel="noreferrer"
-            target="_blank"
-            className="relative"
-          >
-            <Image
-              src="/icons/whatsapp.svg"
-              alt="ícone do whatsapp"
-              width={30}
-              height={30}
-
-            />
-          </a>
-        </li>
-
-        <li>
-          <a href="https://www.instagram.com/this_maxwell/"
-            rel="noreferrer"
-            target="_blank"
-            className="relative"
-          >
-            <Image
-              src="/icons/insta.svg"
-              alt="ícone do instagram"
-              width={30}
-              height={30}
-            />
-          </a>
-        </li>
-
-        <li>
           <a href="https://www.linkedin.com/in/maxwell-santos-2ab722210"
             rel="noreferrer"
             target="_blank"
